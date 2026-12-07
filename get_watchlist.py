@@ -1,3 +1,7 @@
+# Adapted from https://github.com/sidward35/letterboxd-justwatch, which is
+# published without a licence. This file is not covered by the MIT licence
+# in this repository.
+
 import urllib.request
 import ssl
 from bs4 import BeautifulSoup

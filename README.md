@@ -4,6 +4,8 @@ Thanks to sidward35 for the code to get the watchlist from Letterboxd.
 
 Taken from [this](https://github.com/sidward35/letterboxd-justwatch) project.
 
+`get_watchlist.py` is adapted from that project, which is published without a licence, so that file is not covered by this repository's MIT licence.
+
 # MagnetBox
 Automatically find and download torrents through a Letterboxd users watchlist using 1337x and qBittorrent, in Python.
 
@@ -23,7 +25,7 @@ The code is not great and it's not meant to be easily extendable. Just a quick h
 
 1. Clone repository and enter folder:
 ```bash
-git clone https://github.com/affeltrucken/MagnetBox; cd MagnetBox
+git clone https://github.com/aldinsmajlovic/MagnetBox; cd MagnetBox
 ```
 
 ___
@@ -75,7 +77,7 @@ ___
 
 Script should then get your watchlist, find the best torrent for each movie, and download them through qBitTorrent to the earlier specified save location.
 
-![script](https://github.com/affeltrucken/MagnetBox/raw/main/script.png)
+![script](https://github.com/aldinsmajlovic/MagnetBox/raw/main/script.png)
 
 # Contributions
 
